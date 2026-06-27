@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 app = FastAPI()
 
-books = books = [
+books = [
     {"id": 1, "title": "Python Basic", "quantity": 12},
     {"id": 2, "title": "FastAPI Beginner", "quantity": 3},
     {"id": 3, "title": "Clean Code", "quantity": 5},
